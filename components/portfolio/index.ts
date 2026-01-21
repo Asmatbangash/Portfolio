@@ -1,0 +1,8 @@
+export { Navbar } from "./navbar"
+export { HeroSection } from "./hero-section"
+export { AboutSection } from "./about-section"
+export { ProjectsSection } from "./projects-section"
+export { ExperienceSection } from "./experience-section"
+export { ContactSection } from "./contact-section"
+export { Footer } from "./footer"
+export { LoadingScreen } from "./loading-screen"
