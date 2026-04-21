@@ -66,7 +66,7 @@ export function AboutSection() {
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
             <motion.div variants={itemVariants} className="space-y-6">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                I'm a passionate Full Stack Developer with over 8 months of experience 
+                I'm a passionate Full Stack Developer with over 8+ months of experience 
                 building web applications. I specialize in the MERN stack and love 
                 creating elegant solutions to complex problems.
               </p>
